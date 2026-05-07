@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    // "baseUrl": "./",  //不能用了
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
